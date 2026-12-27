@@ -14,6 +14,7 @@ export const drive = {
   final: 0,        // 0..1 visibility of the closing scene
   showcase: null as null | { t: number; playing: boolean; format: 'landscape' | 'portrait' | 'vertical'; capture: boolean },
   stepping: false, // frame-stepped capture
+  film: false,     // ?film=1: the recorder owns the clock (scene renders only when stepped)
   fps: 60,
   showcaseCard: 0, // closing brand card opacity in /showcase
 };

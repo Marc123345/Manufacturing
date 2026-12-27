@@ -178,7 +178,8 @@ function Director() {
 
 export default function Experience() {
   const quality = useXP((s) => s.quality);
-  const capture = !!drive.showcase?.capture;
+  // /showcase capture and ?film=1 (scripts/film.mjs) render only when the recorder steps a frame
+  const capture = !!drive.showcase?.capture || drive.film;
   useEffect(() => {
     (window as unknown as { __forge: unknown }).__forge = {
       ready: () => useXP.getState().allReady,

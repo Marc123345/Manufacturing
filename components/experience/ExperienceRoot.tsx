@@ -30,12 +30,13 @@ export default function ExperienceRoot({ showcase = false }: { showcase?: boolea
     const ok = hasWebGL() && qs.get('webgl') !== 'off';
     const reduced = prefersReducedMotion() || qs.get('motion') === 'reduced';
     drive.touch = matchMedia('(pointer: coarse)').matches;
+    drive.film = qs.get('film') === '1';
     if (showcase) {
       const f = qs.get('format');
       drive.showcase = { t: Number(qs.get('t') ?? 0), playing: qs.get('paused') !== 'true', format: f === 'portrait' ? 'portrait' : f === 'vertical' ? 'vertical' : 'landscape', capture: qs.get('capture') === '1' };
       document.documentElement.classList.add('showcase');
     }
-    useXP.getState().set({ webgl: ok, quality: showcase ? 'high' : detectQuality(), reduced });
+    useXP.getState().set({ webgl: ok, quality: showcase || drive.film ? 'high' : detectQuality(), reduced });
     if (ok) useModel.preload(modelUrl('impeller-finished'));
   }, [showcase]);
 
