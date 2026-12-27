@@ -1,0 +1,14 @@
+node_modules
+.next
+video/frames-*
+video/*.mp4
+scripts/blender/out/*.blend1
+test-results
+playwright-report
+.vercel
+*.tsbuildinfo
+.env*
+video/frames/
+__pycache__/
+*.pyc
+.DS_Store

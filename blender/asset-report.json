@@ -1,0 +1,82 @@
+[
+  {
+    "asset": "impeller-finished.glb",
+    "source_kb": 591,
+    "web_kb": 125,
+    "gzip_kb": 53,
+    "primitives": 4,
+    "triangles": 26842
+  },
+  {
+    "asset": "impeller-raw.glb",
+    "source_kb": 1700,
+    "web_kb": 250,
+    "gzip_kb": 189,
+    "primitives": 3,
+    "triangles": 55150
+  },
+  {
+    "asset": "metal-grains.glb",
+    "source_kb": 18,
+    "web_kb": 9,
+    "gzip_kb": 5,
+    "primitives": 3,
+    "triangles": 960
+  },
+  {
+    "asset": "material-specimen.glb",
+    "source_kb": 68,
+    "web_kb": 16,
+    "gzip_kb": 8,
+    "primitives": 1,
+    "triangles": 2274
+  },
+  {
+    "asset": "deposition-nozzle.glb",
+    "source_kb": 340,
+    "web_kb": 88,
+    "gzip_kb": 35,
+    "primitives": 29,
+    "triangles": 12226
+  },
+  {
+    "asset": "robotic-assembly.glb",
+    "source_kb": 657,
+    "web_kb": 175,
+    "gzip_kb": 65,
+    "primitives": 61,
+    "triangles": 23298
+  },
+  {
+    "asset": "rotary-platform.glb",
+    "source_kb": 178,
+    "web_kb": 46,
+    "gzip_kb": 16,
+    "primitives": 8,
+    "triangles": 5324
+  },
+  {
+    "asset": "forge-m1.glb",
+    "source_kb": 1196,
+    "web_kb": 138,
+    "gzip_kb": 40,
+    "primitives": 75,
+    "triangles": 13396
+  },
+  {
+    "asset": "manufacturing-facility.glb",
+    "source_kb": 671,
+    "web_kb": 121,
+    "gzip_kb": 27,
+    "primitives": 76,
+    "triangles": 10296
+  },
+  {
+    "asset": "industrial-environment.glb",
+    "source_kb": 1553,
+    "web_kb": 312,
+    "gzip_kb": 109,
+    "primitives": 58,
+    "triangles": 72040
+  }
+]
